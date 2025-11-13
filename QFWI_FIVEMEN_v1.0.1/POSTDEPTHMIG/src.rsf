@@ -1,0 +1,8 @@
+n1=2
+n2=64
+d2=1
+o2=0
+label1="Coordinate(x-z)"
+label2="Source"
+data_format="native_float"
+in=/jet/home/dkim8/RSFDATA/src.bin

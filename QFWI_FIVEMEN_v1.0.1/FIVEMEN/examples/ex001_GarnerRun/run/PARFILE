@@ -1,0 +1,14 @@
+npml = 20				# Thickness of the PML sponges
+f0 = 20.				# Computing reference frequency
+f0m = 40. 				# Model reference frequency
+fc = 1e3 				# Cut-off frequency of the low-pass filter (only used for lp=y)
+dt = 6.25e-05				# Time interval
+tmax = 0.45				# Max simulation time
+c0 = model/m_c0_sh.rsf		# Initial reference velocity model
+c0t = model/m_c0t_sh.rsf	        # Target reference velocity model
+Q = model/m_Q_sh.rsf		# Initial Q model
+Qt = model/m_Qt_sh.rsf		# Target Q model
+rho = model/m_rho_sh.rsf	        # Density model
+src = model/src.rsf		        # Source locations
+rec = model/rec.rsf		        # Receiver locations
+stf = model/stf_f1.rsf		        # Source time functions

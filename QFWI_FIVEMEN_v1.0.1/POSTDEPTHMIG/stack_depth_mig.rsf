@@ -1,0 +1,366 @@
+n1=3600
+d1=0.000125
+o1=0
+label1="Time"
+unit1="s"
+n2=251
+d2=0.002
+o2=0
+label2="Trace"
+unit2="#"
+data_format="native_float"
+in=/jet/home/dkim8/RSFDATA/stack_time_near.bin4.0	sfbandpass	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	in="stdin"
+
+4.0	sfwindow	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	d2=0.002
+	n2=251
+	o1=0
+	o2=0
+	label1="Time"
+	data_format="native_float"
+	label2="Trace"
+	esize=4
+	j1=1
+	in="stdout"
+	unit1="s"
+	unit2="#"
+	d1=0.000125
+	n1=3600
+	in="stdin"
+
+4.0	sfwindow	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	d2=0.002
+	n2=251
+	o1=0.05
+	o2=0
+	label1="Time"
+	data_format="native_float"
+	label2="Trace"
+	min1=0.05
+	esize=4
+	in="stdout"
+	unit1="s"
+	unit2="#"
+	d1=0.000125
+	n1=3200
+	in="stdin"
+
+4.0	sfput	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	data_format="native_float"
+	o1=0
+	in="stdout"
+	in="stdin"
+
+4.0	sffft1	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	o1=0
+	label1="Frequency"
+	data_format="native_complex"
+	fft_n1=3200
+	esize=8
+	fft_o1=0
+	in="stdout"
+	fft_label1="Time"
+	unit1="Hz"
+	d1=2.5
+	n1=1601
+	in="stdin"
+
+4.0	sffft3	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	d2=0.976562
+	n2=512
+	fft3_n2=251
+	o2=-250
+	fft3_o2=0
+	data_format="native_complex"
+	label2="Wavenumber"
+	fft3_label2="Trace"
+	esize=8
+	in="stdout"
+	unit2="1/#"
+	in="stdin"
+
+4.0	sfdipfilter	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	data_format="native_complex"
+	esize=8
+	in="stdout"
+	in="stdin"
+
+4.0	sffft3	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	d2=0.002
+	n2=251
+	o2=0
+	data_format="native_complex"
+	label2="Trace"
+	esize=8
+	in="stdout"
+	unit2="#"
+	in="stdin"
+
+4.0	sffft1	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	o1=0
+	label1="Time"
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	unit1="s"
+	d1=0.000125
+	n1=3200
+	in="stdin"
+
+4.0	sfpef	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	data_format="native_float"
+	esize=4
+	in="/ocean/projects/ees230022p/dkim8/RSFDATA/tmp_stack_time.rsf@"
+4.0	sfcostaper	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	in="stdin"
+
+4.0	sffft1	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	o1=0
+	label1="Frequency"
+	data_format="native_complex"
+	fft_n1=3200
+	esize=8
+	fft_o1=0
+	in="stdout"
+	fft_label1="Time"
+	unit1="Hz"
+	d1=2.5
+	n1=1601
+	in="stdin"
+
+4.0	sfwindow	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	d2=0.002
+	n2=251
+	o1=0
+	o2=0
+	label1="Frequency"
+	data_format="native_complex"
+	label2="Trace"
+	esize=8
+	max1=160.
+	in="stdout"
+	unit1="Hz"
+	unit2="#"
+	d1=2.5
+	n1=65
+	in="stdin"
+
+4.0	sftransp	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	o1=0
+	d2=2.5
+	n2=65
+	label1="Trace"
+	o2=0
+	data_format="native_complex"
+	label2="Frequency"
+	esize=8
+	in="stdout"
+	unit1="#"
+	unit2="Hz"
+	d1=0.002
+	n1=251
+	in="stdin"
+
+4.0	sftransp	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	n2=1
+	d3=2.5
+	n3=65
+	data_format="native_complex"
+	o3=0
+	label3="Frequency"
+	esize=8
+	in="stdout"
+	unit3="Hz"
+	in="stdin"
+
+4.0	sfzomig3	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	d2=2.5
+	n2=1
+	o1=0
+	d3=0.001
+	n3=501
+	o2=0
+	label1="mx"
+	data_format="native_float"
+	o3=0
+	label2="my"
+	label3="z"
+	esize=4
+	in="stdout"
+	unit1="#"
+	unit2="Hz"
+	d1=0.002
+	n1=251
+	in="stdin"
+
+4.0	sftransp	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:11 2025
+
+	d2=0.001
+	n2=501
+	o2=0
+	d3=2.5
+	n3=1
+	data_format="native_float"
+	label2="z"
+	o3=0
+	label3="my"
+	esize=4
+	in="stdout"
+	unit2="Hz"
+	unit3="Hz"
+	in="stdin"
+
+4.0	sftransp	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:20 2025
+
+	o1=0
+	d2=0.002
+	n2=251
+	label1="z"
+	o2=0
+	data_format="native_float"
+	label2="mx"
+	esize=4
+	in="stdout"
+	unit1="Hz"
+	unit2="#"
+	d1=0.001
+	n1=501
+	in="stdin"
+
+4.0	sfput	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:20 2025
+
+	in="/ocean/projects/ees230022p/dkim8/RSFDATA/tmp_stack_depth.rsf@"
+	d2=2
+	data_format="native_float"
+	unit1=m
+	unit2=m
+	d1=1
+4.0	sfwindow	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:20 2025
+
+	d2=2
+	n2=1
+	o1=0
+	o2=0
+	label1="z"
+	data_format="native_float"
+	label2="mx"
+	min2=0
+	esize=4
+	in="stdout"
+	max2=0
+	unit1="m"
+	unit2="m"
+	d1=1
+	n1=501
+	in="stdin"
+
+4.0	sfpad	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:20 2025
+
+	o1=-9
+	beg1=9
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	n1=551
+	in="stdin"
+
+4.0	sfput	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:20 2025
+
+	data_format="native_float"
+	o3=0
+	in="stdout"
+	o1=0
+	o2=0
+	in="stdin"
+
+4.0	sfwindow	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:20 2025
+
+	o1=0
+	label1="z"
+	data_format="native_float"
+	esize=4
+	max1=500
+	in="/ocean/projects/ees230022p/dkim8/RSFDATA/tmp_0.rsf@"
+	unit1="m"
+	d1=1
+	n1=501
+4.0	sfcat	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:28 2025
+
+	n2=251
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	in="stdin"
+
+4.0	sfput	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:28 2025
+
+	o1=0
+	o2=0
+	n1=501
+	o3=0
+	n2=251
+	in="/ocean/projects/ees230022p/dkim8/RSFDATA/tmp_stack_depth_elev.rsf@"
+	n3=1
+	data_format="native_float"
+	unit1=km
+	d1=0.001
+	label1=z
+	unit2=km
+	d2=0.002
+	label2=x
+	unit3=m
+	d3=2.5
+	label3=y
+4.0	sfagc	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:28 2025
+
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	in="stdin"
+
+4.0	sfbandpass	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:28 2025
+
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	in="stdin"
+
+4.0	sfwindow	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:28 2025
+
+	d2=0.002
+	n2=251
+	o1=0
+	o2=0
+	label1="z"
+	data_format="native_float"
+	label2="x"
+	esize=4
+	max1=0.1
+	in="/ocean/projects/ees230022p/dkim8/RSFDATA/stack_depth_mig.rsf@"
+	unit1="km"
+	unit2="km"
+	d1=0.001
+	n1=101

@@ -1,0 +1,12 @@
+n1=101
+n2=501
+o1=0
+o2=0
+d1=1
+d2=1
+data_format="native_float"
+label1="z"
+label2="x"
+unit1="m"
+unit2="m"
+in=/jet/home/dkim8/RSFDATA/m_Q_sh.bin

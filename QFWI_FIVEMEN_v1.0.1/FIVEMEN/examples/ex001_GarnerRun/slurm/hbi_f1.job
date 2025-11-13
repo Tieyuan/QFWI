@@ -1,0 +1,23 @@
+#!/bin/bash
+#SBATCH --job-name=hbi_f1
+#SBATCH --output=./logs/loghbi_f1.out
+#SBATCH --partition=RM
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=dqk5671@psu.edu
+#SBATCH --time=08:00:00
+#SBATCH --nodes=4
+#SBATCH --cpus-per-task=32
+#SBATCH --ntasks-per-node=4
+#SBATCH --ntasks=16
+
+export OMP_NUM_THREADS=32
+
+echo "Host name: `hostname`"
+echo "Job Begin: `date`"
+
+wkdir=/jet/home/dkim8/001_FIVEMEN/FIVEMEN/examples/ex001_GarnerRun/run
+cd ${wkdir}
+
+mpirun -np 16 --map-by node:PE=32 -x MXM_LOG_LEVEL=error /jet/home/dkim8/001_FIVEMEN/FIVEMEN/examples/../FIVEMEN_4DK/bin/fivemen_hbi verb=y prog=n srt=n mscale=y usedmask=y usegmask=y usePCil=n usesmo=y usehorf=n oip=y gnh=y npml=20 nth=32 obj=1 rint=1 itermax=4 ilmax=10 ils=4 f0=20. f0m=40. fc=1e3 c0mu=4340 c0ml=340 Qu=10000 Ql=1 isigmax=5. isigmaz=2.5 fcxhor=1e4 fczhor=1e4 crefsrc=1500 crefrec=1500 sigsrtratio=.25 rsrtratio=1. lspertc=5e-3 lspertg=5e-3 dctol=1e-5 dgtol=1e-5 eps1=1e-5 eps2=1e-5 s1PC=1. s2PC=1. estfsoff=0. estfloff=200. estecuts=0.0 estecut=0.05 estlcut=0.2 estlcuts=0.3 estfecuts=0.0 estfecut=5.0 estflcut=40.0 estflcuts=60.0 srcestdel=1e-3 srcestkap=-2. depthsw=0. geot=2 useestf=y nestiter=1 c0=model/m_c0_sh.rsf rho=model/m_rho_sh.rsf Q=model/m_Q_sh.rsf src=model/src.rsf rec=model/rec.rsf stf=model/stf_f1.rsf dat=ex001_dat_f1.rsf dmask=ex001_dmask_f1.rsf gmask=ex001_gmask.rsf PC= PCil=ex001_PC_GNH.rsf Hc=ex001_Hc_f1.rsf Hg=ex001_Hg_f1.rsf syn=ex001_syn_f1.rsf J=ex001_J_f1.rsf HKc=ex001_HKc_f1.rsf HKg=ex001_HKg_f1.rsf deltac=ex001_deltac_f1.rsf deltag=ex001_deltag_f1.rsf Hdc=ex001_Hdc_f1.rsf Hdg=ex001_Hdg_f1.rsf estf=ex001_estf_f1.rsf c0f=ex001_c0f_f1.rsf Qf=ex001_Qf_f1.rsf bdir=/ocean/projects/ees230022p/dkim8/RSFDATA/ 
+
+echo "Job End: `date`"

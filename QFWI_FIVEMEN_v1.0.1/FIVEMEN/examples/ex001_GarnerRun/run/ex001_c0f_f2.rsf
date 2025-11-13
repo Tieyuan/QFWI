@@ -1,0 +1,15 @@
+4.0	fivemen_hbi	examples/ex001_GarnerRun/run:	dkim8@r112.ib.bridges2.psc.edu	Tue Nov  4 16:23:14 2025
+
+	d2=1
+	n2=501
+	o1=0
+	o2=0
+	label1="z"
+	data_format="native_float"
+	label2="x"
+	esize=4
+	in="/ocean/projects/ees230022p/dkim8/RSFDATA/ex001_c0f_f2.rsf@"
+	unit1="m"
+	unit2="m"
+	d1=1
+	n1=101

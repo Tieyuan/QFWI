@@ -1,0 +1,5 @@
+n1=501
+o1=0
+d1=1
+data_format="native_float"
+in=/jet/home/dkim8/RSFDATA/topo.bin

@@ -1,0 +1,46 @@
+	o1=0
+	o2=0
+	data_format="native_float"
+	esize=4
+	d1=0.001
+	n1=501
+	d2=0.002
+	n2=251
+	o2=0
+	data_format="native_float"
+	label="Velocity"
+	esize=4
+	in="/jet/home/dkim8/RSFDATA/m_c0_sh_mbls.bin"
+4.0	sftransp	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	o1=0
+	d2=0.001
+	n2=501
+	o2=0
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	d1=0.002
+	n1=251
+	in="stdin"
+
+4.0	sftransp	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	n2=1
+	d3=0.001
+	n3=501
+	data_format="native_float"
+	o3=0
+	esize=4
+	in="stdout"
+	in="stdin"
+
+4.0	sfmath	home/dkim8/POSTDEPTHMIG:	dkim8@r001.ib.bridges2.psc.edu	Thu Nov  6 14:33:10 2025
+
+	x2=2
+	input=0
+	x3=3
+	data_format="native_float"
+	esize=4
+	in="/ocean/projects/ees230022p/dkim8/RSFDATA/slo.rsf@"
+	x1=1

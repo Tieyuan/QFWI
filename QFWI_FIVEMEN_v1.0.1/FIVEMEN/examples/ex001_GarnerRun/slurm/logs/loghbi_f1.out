@@ -1,0 +1,371 @@
+Host name: r236.ib.bridges2.psc.edu
+Job Begin: Mon Nov  3 14:10:58 EST 2025
+###############################################
+#                                             #
+#                   FIVEMEN                   #
+#                                             #
+###############################################
+# MODULE: HESSIAN-BASED WAVEFORM INVERSION    #
+#                                             #
+# PROCESS NUMBER:              16             #
+# THREADS PER PROCESS:         32             #
+# SOURCE NUMBER:               64             #
+# BATCH NUMBER:                 4             #
+# BATCH SIZE:                  16             #
+# MAX ITERATION:                4             #
+# MAX INNER ITERATION:         10             #
+# SOURCE NUMBER:               64             #
+# C DEVIATION:          3.597E+03 m/s         #
+# G DEVIATION:          2.500E-01             #
+# C TOLERANCE:              0.001 %           #
+# G TOLERANCE:              0.001 %           #
+###############################################
+
+
+-------------------------- ITERATION    0 --------------------------
+
+GRADIENT COMPUTATION .......................
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+CG INNER LOOP ..............................
+
+****** INNER LOOP ITER   0 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   1 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   2 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   3 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   4 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   5 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   6 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   7 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   8 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   9 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+LINE SEARCH ................................
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+ITERATION SUMMARY...........................
+   OBJECTIVE FUNCTION:  1.023E-03
+   MAXIMUM C UPDATE:        7.843 %
+   MAXIMUM G UPDATE:        7.843 %
+
+
+-------------------------- ITERATION    1 --------------------------
+
+GRADIENT COMPUTATION .......................
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+CG INNER LOOP ..............................
+
+****** INNER LOOP ITER   0 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   1 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   2 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   3 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   4 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   5 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   6 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   7 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   8 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   9 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+LINE SEARCH ................................
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+ITERATION SUMMARY...........................
+   OBJECTIVE FUNCTION:  9.027E-04
+   MAXIMUM C UPDATE:        9.740 %
+   MAXIMUM G UPDATE:        9.740 %
+
+
+-------------------------- ITERATION    2 --------------------------
+
+GRADIENT COMPUTATION .......................
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+CG INNER LOOP ..............................
+
+****** INNER LOOP ITER   0 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   1 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   2 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   3 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   4 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   5 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   6 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   7 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   8 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   9 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+LINE SEARCH ................................
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+ITERATION SUMMARY...........................
+   OBJECTIVE FUNCTION:  8.259E-04
+   MAXIMUM C UPDATE:       11.012 %
+   MAXIMUM G UPDATE:       11.012 %
+
+
+-------------------------- ITERATION    3 --------------------------
+
+GRADIENT COMPUTATION .......................
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+CG INNER LOOP ..............................
+
+****** INNER LOOP ITER   0 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   1 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   2 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   3 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   4 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   5 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   6 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   7 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   8 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+****** INNER LOOP ITER   9 ********
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+LINE SEARCH ................................
+
+###### BATCH 0001 / 0004                             
+###### BATCH 0002 / 0004                             
+###### BATCH 0003 / 0004                             
+###### BATCH 0004 / 0004                             
+ITERATION SUMMARY...........................
+   OBJECTIVE FUNCTION:  7.665E-04
+   MAXIMUM C UPDATE:        7.245 %
+   MAXIMUM G UPDATE:        7.245 %
+
+
+# OPERATION COMPLETE
+# ELAPSED TIME:   17202.6092
+Job End: Mon Nov  3 18:57:45 EST 2025

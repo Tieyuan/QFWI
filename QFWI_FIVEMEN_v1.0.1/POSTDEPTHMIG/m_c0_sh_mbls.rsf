@@ -1,0 +1,13 @@
+	o1=0
+	o2=0
+	data_format="native_float"
+	esize=4
+	d1=0.001
+	n1=501
+	d2=0.002
+	n2=251
+	o2=0
+	data_format="native_float"
+	label="Velocity"
+	esize=4
+	in="/jet/home/dkim8/RSFDATA/m_c0_sh_mbls.bin"

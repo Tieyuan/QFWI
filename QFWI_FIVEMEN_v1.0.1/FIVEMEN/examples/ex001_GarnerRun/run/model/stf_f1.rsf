@@ -1,0 +1,42 @@
+n1=960
+n2=64
+d1=6.25e-05
+d2=1
+o1=0
+o2=0
+unit1="s"
+label1="Time"
+label2="Source"
+data_format="native_float"
+in=/ocean/projects/ees230022p/dkim8/FIVEMEN/CZO_GarnerRun/model/./stf.bin4.0	sfpad	FIVEMEN/CZO_GarnerRun/model:	dkim8@r001.ib.bridges2.psc.edu	Wed Apr  2 22:24:46 2025
+
+	o1=-0.04
+	beg1=640
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	n1=7201
+	in="stdin"
+
+4.0	sfput	FIVEMEN/CZO_GarnerRun/model:	dkim8@r001.ib.bridges2.psc.edu	Wed Apr  2 22:24:46 2025
+
+	data_format="native_float"
+	o1=0
+	in="stdout"
+	in="stdin"
+
+4.0	sfbandpass	FIVEMEN/CZO_GarnerRun/model:	dkim8@r001.ib.bridges2.psc.edu	Wed Apr  2 22:24:46 2025
+
+	data_format="native_float"
+	esize=4
+	in="stdout"
+	in="stdin"
+
+4.0	sfmath	FIVEMEN/CZO_GarnerRun/model:	dkim8@r001.ib.bridges2.psc.edu	Wed Apr  2 22:24:46 2025
+
+	x2=2
+	input=0
+	data_format="native_float"
+	esize=4
+	in="/jet/home/dkim8/RSFDATA/stf_f1.rsf@"
+	x1=1
